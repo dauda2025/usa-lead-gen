@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get a Fast Quote — HVAC, Plumbing & Electrical | TX · AZ · FL · NC · GA</title>
+<meta name="description" content="Request a same-day quote from a licensed local pro. AC repair, plumbers and electricians in fast-growing Texas, Arizona, Florida, North Carolina and Georgia communities.">
+<style>
+:root{--navy:#0f2040;--blue:#1463d8;--orange:#ff6b1a;--bg:#f4f6fa;--card:#fff;--mut:#5b6b82;--ok:#0a7a42;--err:#c0392b}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:#16233a}
+header{background:var(--navy);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header b{font-size:19px}header .tag{background:var(--orange);padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.hero{text-align:center;padding:34px 20px 8px}.hero h1{margin:0 0 8px;font-size:clamp(26px,4.5vw,42px);color:var(--navy)}
+.hero p{color:var(--mut);max-width:720px;margin:0 auto}
+.trust{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px auto 4px;font-size:13px;color:var(--mut)}
+.trust span{background:#fff;border:1px solid #dbe3ee;padding:6px 12px;border-radius:999px}
+.wrap{max-width:760px;margin:18px auto 50px;padding:0 16px}
+.card{background:var(--card);border-radius:16px;box-shadow:0 8px 30px rgba(15,32,64,.12);padding:24px}
+.tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:20px}
+.tab{border:2px solid #dbe3ee;background:#fff;border-radius:12px;padding:12px 6px;cursor:pointer;font-weight:700;font-size:15px;color:var(--navy)}
+.tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.tab small{display:block;font-weight:400;font-size:12px;opacity:.85}
+label{display:block;font-weight:600;margin:16px 0 6px;font-size:14px}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid #ccd6e4;border-radius:10px;font-size:16px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill input{display:none}.pill span{display:inline-block;padding:9px 14px;border:1.5px solid #ccd6e4;border-radius:999px;cursor:pointer;font-size:14px;background:#fff}
+.pill input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mut);margin-top:18px;font-weight:400}
+.consent input{width:auto;margin-top:3px}
+button[type=submit]{width:100%;margin-top:20px;background:var(--orange);color:#fff;border:0;padding:16px;border-radius:12px;font-size:18px;font-weight:800;cursor:pointer}
+button[type=submit]:hover{filter:brightness(.94)}
+.err{color:var(--err);font-size:13px;margin-top:4px;display:none}
+.success{display:none;background:#e8f7ee;border:1px solid #9adbb5;color:var(--ok);border-radius:12px;padding:18px;text-align:center;margin-top:16px}
+.small{font-size:12px;color:var(--mut);text-align:center;margin-top:12px}
+.admin{margin-top:26px;border-top:1px dashed #ccd6e4;padding-top:14px;font-size:13px}
+.admin button{background:#fff;border:1px solid #ccd6e4;border-radius:8px;padding:8px 12px;cursor:pointer;margin-right:8px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px}
+</style></head>
+<body>
+<header><b>⚡☀️💧 HomeTrue Pros</b><span class="tag">Licensed local pros · Same-day response</span></header>
+
+<section class="hero">
+<h1>Need a pro fast? Get a free quote in 60 seconds.</h1>
+<p>AC out in the heat? Leak spreading? Panel sparking? Pick your service and city — we'll match you with a licensed <b>HVAC, plumbing or electrical</b> company serving your area and have them call you back.</p>
+<div class="trust"><span>✓ Licensed &amp; insured</span><span>✓ No obligation quote</span><span>✓ Response within business hours</span><span>✓ TX · AZ · FL · NC · SC · GA</span></div>
+</section>
+
+<div class="wrap"><div class="card">
+<form id="leadForm" novalidate>
+<div class="tabs" role="tablist" aria-label="Service">
+  <button type="button" class="tab" data-service="HVAC" aria-selected="true">❄️ HVAC<small>AC · Heating · Replacement</small></button>
+  <button type="button" class="tab" data-service="Plumbing" aria-selected="false">💧 Plumbing<small>Leaks · Water heaters</small></button>
+  <button type="button" class="tab" data-service="Electrical" aria-selected="false">⚡ Electrical<small>Panels · EV chargers</small></button>
+</div>
+<input type="hidden" id="service" value="HVAC">
+
+<label>What do you need help with? *</label>
+<div class="pills" id="issuePills"></div>
+<div class="err" id="errIssue">Please choose one.</div>
+
+<div class="row">
+  <div><label>Service city *</label>
+  <select id="city" required>
+    <option value="">Select your city…</option>
+    <optgroup label="Texas — Dallas–Fort Worth &amp; Houston suburbs (fastest growth in US)">
+      <option>Celina, TX</option><option>Princeton, TX</option><option>Melissa, TX</option><option>Anna, TX</option><option>Forney, TX</option><option>McKinney, TX</option><option>Fulshear, TX (Houston)</option><option>Hutto, TX (Austin)</option><option>Fort Worth, TX</option><option>Other TX</option>
+    </optgroup>
+    <optgroup label="Arizona — Phoenix suburbs (extreme cooling demand)">
+      <option>Queen Creek, AZ</option><option>Surprise, AZ</option><option>Goodyear, AZ</option><option>Mesa, AZ</option><option>Phoenix, AZ</option><option>Other AZ</option>
+    </optgroup>
+    <optgroup label="Florida — Central / Atlantic">
+      <option>Haines City, FL</option><option>Port St. Lucie, FL</option><option>Jacksonville, FL</option><option>Orlando, FL</option><option>Tampa, FL</option><option>Other FL</option>
+    </optgroup>
+    <optgroup label="North / South Carolina">
+      <option>Charlotte, NC</option><option>Fort Mill, SC</option><option>Raleigh, NC</option><option>Greenville, SC</option><option>Other NC/SC</option>
+    </optgroup>
+    <optgroup label="Georgia">
+      <option>Atlanta, GA</option><option>Other GA</option>
+    </optgroup>
+  </select><div class="err" id="errCity">Please select a city.</div></div>
+
+  <div><label>How urgent is it? *</label>
+  <select id="urgency" required><option value="">Select…</option><option>Emergency — today</option><option>Within 2–3 days</option><option>This week</option><option>Planning / getting quotes</option></select>
+  <div class="err" id="errUrgency">Please select urgency.</div></div>
+</div>
+
+<label id="detailLabel">System / job details</label>
+<select id="detail"></select>
+
+<label>Anything else we should know? (optional)</label>
+<textarea id="notes" rows="2" placeholder="e.g. AC 12 years old, house 2,400 sq ft, gate code…"></textarea>
+
+<div class="row">
+  <div><label>First &amp; last name *</label><input id="name" autocomplete="name" placeholder="e.g. Maria Garcia"><div class="err" id="errName">Please enter your name.</div></div>
+  <div><label>Mobile phone *</label><input id="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567"><div class="err" id="errPhone">Enter a valid US mobile number.</div></div>
+</div>
+<div class="row">
+  <div><label>Email *</label><input id="email" type="email" autocomplete="email" placeholder="you@email.com"><div class="err" id="errEmail">Enter a valid email.</div></div>
+  <div><label>ZIP code *</label><input id="zip" inputmode="numeric" maxlength="5" placeholder="75001"><div class="err" id="errZip">Enter a 5-digit ZIP.</div></div>
+</div>
+
+<label class="consent"><input type="checkbox" id="consent">
+<span>By submitting, I agree to be contacted by phone call, text/SMS and email by HomeTrue Pros and its partner licensed HVAC/plumbing/electrical companies about my request, including via automated technology. Consent is not a condition of purchase. Msg &amp; data rates may apply. See privacy policy.</span></label>
+<div class="err" id="errConsent">Please check the box so we can contact you.</div>
+
+<button type="submit" id="submitBtn">Get My Free Quote →</button>
+<p class="small">Free · No spam · Your details are only shared with a vetted local pro for this request.</p>
+</form>
+
+<div class="success" id="success">✅ <b>Request received!</b><br>A local pro (or our team) will call/text you shortly during business hours.<br><span id="successRef"></span><br><br><button onclick="resetForm()" style="background:#fff;border:1px solid #9adbb5;border-radius:8px;padding:8px 14px;cursor:pointer">Submit another request</button></div>
+
+<div class="admin"><b>Admin (owner only):</b> leads saved in this browser until delivered.
+<button type="button" onclick="exportCSV()">⬇ Download leads (CSV)</button><button type="button" onclick="if(confirm('Clear all saved leads?')){localStorage.removeItem('htp_leads');alert('Cleared')}">Clear leads</button>
+<span id="leadCount"></span></div>
+</div></div>
+<footer>HomeTrue Pros is a referral service, not a contractor. Partner companies are independently licensed &amp; insured.<br>To deliver every lead automatically (email/SMS/Google Sheet), set <code>WEBHOOK_URL</code> in the script below — see README.md.</footer>
+
+<script>
+/* ===== CONFIG: paste your Zapier / Make / Formspree webhook URL here to receive EVERY lead instantly ===== */
+const WEBHOOK_URL = "";  // e.g. "https://hooks.zapier.com/hooks/catch/123456/abcdef/"
+
+const ISSUES = {
+ HVAC:["AC not cooling","AC broke down","Heating problem","New system / replacement quote","Tune-up / maintenance","Mini-split / ductless","Indoor air quality"],
+ Plumbing:["Burst / leaking pipe","Clogged drain","Water heater repair","Water heater replacement","Repiping quote","Sewer line issue","Bathroom / kitchen remodel","Low water pressure"],
+ Electrical:["Panel upgrade","EV charger install","Troubleshooting / outlet issue","Lighting / ceiling fans","Whole-home surge protection","Generator install","Remodel / new circuit"]
+};
+const DETAILS = {
+ HVAC:["Central AC","Heat pump","Furnace + AC","Mini-split","Don't know — help me figure it out"],
+ Plumbing:["Single-family home","Condo / townhouse","Commercial","Don't know"],
+ Electrical:["Single-family home","Condo / townhouse","Commercial","Don't know"]
+};
+let service="HVAC";
+const $=id=>document.getElementById(id);
+function renderPills(){
+  $("issuePills").innerHTML = ISSUES[service].map((s,i)=>`<label class="pill"><input type="radio" name="issue" value="${s}"><span>${s}</span></label>`).join("");
+  $("detail").innerHTML = DETAILS[service].map(s=>`<option>${s}</option>`).join("");
+  $("detailLabel").textContent = service==="HVAC"?"Your system":service==="Plumbing"?"Property type":"Property type";
+}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected","false"));
+  t.setAttribute("aria-selected","true"); service=t.dataset.service; $("service").value=service; renderPills();
+});
+renderPills();
+function validPhone(p){return p.replace(/\D/g,"").length===10 || (p.replace(/\D/g,"").length===11 && p.startsWith("1"))}
+function showErr(id,bad){$(id).style.display=bad?"block":"none";return !bad}
+function count(){const n=(JSON.parse(localStorage.getItem("htp_leads")||"[]")).length;$("leadCount").textContent=n?` (${n} saved)`:"";} count();
+
+$("leadForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const issue=(document.querySelector('input[name=issue]:checked')||{}).value||"";
+  let ok=true;
+  ok=showErr("errIssue",!issue)&&ok;
+  ok=showErr("errCity",!$("city").value)&&ok;
+  ok=showErr("errUrgency",!$("urgency").value)&&ok;
+  ok=showErr("errName",!$("name").value.trim())&&ok;
+  ok=showErr("errPhone",!validPhone($("phone").value))&&ok;
+  ok=showErr("errEmail",!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($("email").value))&&ok;
+  ok=showErr("errZip",!/^\d{5}$/.test($("zip").value.trim()))&&ok;
+  ok=showErr("errConsent",!$("consent").checked)&&ok;
+  if(!ok) return;
+  const lead={id:"HTP-"+Date.now().toString(36).toUpperCase(),created_at:new Date().toISOString(),service,issue,city:$("city").value,zip:$("zip").value.trim(),urgency:$("urgency").value,detail:$("detail").value,notes:$("notes").value.trim(),name:$("name").value.trim(),phone:$("phone").value.trim(),email:$("email").value.trim(),source:location.href,consent:true};
+  const all=JSON.parse(localStorage.getItem("htp_leads")||"[]"); all.push(lead); localStorage.setItem("htp_leads",JSON.stringify(all)); count();
+  if(WEBHOOK_URL){try{await fetch(WEBHOOK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)})}catch(_){}}
+  $("leadForm").style.display="none"; $("success").style.display="block";
+  $("successRef").textContent="Reference: "+lead.id+" · "+lead.service+" · "+lead.city;
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+function resetForm(){$("leadForm").reset();$("leadForm").style.display="block";$("success").style.display="none";renderPills();}
+function exportCSV(){
+  const rows=JSON.parse(localStorage.getItem("htp_leads")||"[]"); if(!rows.length){alert("No leads yet.");return}
+  const cols=Object.keys(rows[0]); const csv=[cols.join(","),...rows.map(r=>cols.map(c=>'"'+String(r[c]??"").replace(/"/g,'""')+'"').join(","))].join("\n");
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download="homepros-leads.csv"; a.click();
+}
+</script></body></html>
